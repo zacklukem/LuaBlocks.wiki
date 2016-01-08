@@ -37,7 +37,7 @@ myplugin = {}
 function myplugin.onEnable ()
     bukkit.logger.info("My Plugin onEnable")
     -- You must register the command to make your oncommand function execute.
-    command.registerCommand(name, "mycommand")
+    command.registerCommand("myplugin", "mycommand")
 end
 
 function myplugin.onDisable ()
